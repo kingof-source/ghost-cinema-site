@@ -1,2 +1,1 @@
-# ghost-cinema-site
-Official GHOST CINEMA project website. Discover our upcoming desktop entertainment platform for exploring movies, TV shows, and legitimate streaming options.
+GHOST CINEMA is a Windows desktop movie and television discovery application that allows users to search and explore entertainment, view movie information, posters, ratings and discover legitimate streaming availability. The application is currently under development, with plans for a future public release.
